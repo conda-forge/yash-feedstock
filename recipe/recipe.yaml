@@ -25,7 +25,7 @@ requirements:
     - gettext
     - libxslt
     - make
-    - pkg-config
+    - pkgconf
   host:
     - if: linux
       then: gettext
