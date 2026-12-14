@@ -1,6 +1,6 @@
 context:
   name: Yash
-  version: "2.61"
+  version: "2.62"
   author: magicant
 
 package:
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/${{ author }}/${{ name }}/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 06401f8abfad7ac3bdbce66ccda2c37878fa103a53a3c3ed35e386f2514dd9bd
+  sha256: c42f8f34f644ef7109f88c6f88deb4d58308db1b4b10cf360ec8c7d31f0d5f1e
 
 build:
-  number: 2
+  number: 0
   skip:
     - win
 
@@ -25,7 +25,7 @@ requirements:
     - gettext
     - libxslt
     - make
-    - pkg-config
+    - pkgconf
   host:
     - if: linux
       then: gettext
